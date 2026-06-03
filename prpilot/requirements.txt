@@ -1,0 +1,6 @@
+fastapi
+uvicorn[standard]
+PyGithub
+anthropic
+supabase
+python-dotenv
